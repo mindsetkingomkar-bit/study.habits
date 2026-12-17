@@ -1,0 +1,6 @@
+{
+  "name": "Sankalp Focus",
+  "description": "Gamified study habit tracker, strict coin-gated app blocker, and political rank progression system with Drive backup sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

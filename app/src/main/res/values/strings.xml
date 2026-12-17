@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Sankalp Focus</string>
+    <string name="accessibility_service_label">Sankalp Focus Blocker</string>
+    <string name="accessibility_service_description">Enforces coin-gated access to Instagram and YouTube and prevents bypassing focus locks while study sessions or zero-coin locks are active.</string>
+    <string name="device_admin_label">Sankalp Anti-Uninstall Shield</string>
+    <string name="device_admin_description">Protects Sankalp Focus from accidental or impulsive uninstallation during strict study and coin-lock enforcement.</string>
+    <string name="timer_notification_channel_name">Study Focus Timer</string>
+    <string name="timer_notification_channel_desc">Persistent live timer and coin counter during active study sessions.</string>
+    <string name="alerts_notification_channel_name">Oath &amp; Check-in Alerts</string>
+    <string name="alerts_notification_channel_desc">Nightly honesty check-ins, penalty warnings, and Oath Ceremony alerts.</string>
+</resources>
